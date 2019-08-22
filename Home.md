@@ -35,7 +35,7 @@ During the start of the game, each player will secretly place their battleships 
 
 # Rules of the Game
 
-##Assets
+# Assets
 
 
 
