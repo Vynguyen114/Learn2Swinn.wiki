@@ -22,9 +22,9 @@ Players can move ships to different positions to attack the other player.
 Battleship is a war-themed game. There will be 2 small floaties, 1 medium size floaty and 2 large floaties. The player has to guess the location for the opponent’s floaties and the opponent has to tell if the other player if the shot hit or missed. 
 
 There are 5 different kind of ships that each player will be given during the start of the game:
-•	Gudetama, two holes
-•	Pusheen, three holes
-•	Doge, three holes
+* Gudetama, two holes
+* Pusheen, three holes
+* Doge, three holes
 
 During the start of the game, each player will secretly place their floaties on the pool. Floaties can be placed horizontally or vertically. Players are not allowed to move their floaties once the game has begun. Players will take turn firing human cannons, for each turn, player will call out a letter or number that identifies the row and column (e.g. F7, G1). When the shot is fired, the opponent will respond “miss” or “hit”. For every shots, the shot where it landed will be marked with either a red flag or a white flag. Red flag if the shot successfully hit a ship on the pool and white flag if the player missed the shot.  
 
