@@ -19,7 +19,7 @@ Players can move floaties to different positions to get your people into the opp
 4.	The player must tell the opponent if he/she hits the floatie
 
 ## Overview of the gameplay
-Battleship is a pool party-themed game. There will be 2 small floaties, 1 medium size floaty and 2 large floaties. The player has to guess the location for the opponent’s floaties and the opponent has to tell if the other player if the shot hit or missed. 
+Lean2Swinn is a pool party-themed game. There will be 2 small floaties, 1 medium size floaty and 2 large floaties. The player has to guess the location for the opponent’s floaties and the opponent has to tell if the other player if the shot hit or missed. 
 
 There are 5 different kind of ships that each player will be given during the start of the game:
 * Gudetama, two holes
