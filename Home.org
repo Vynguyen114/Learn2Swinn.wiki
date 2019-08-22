@@ -1,2 +1,7 @@
-This is the front page of Battleship from group 3 of the tutorial class at 6h30pm on Thursday. 
+This is the front page of *Battleship *from group 3 of the tutorial class at 6h30pm on Thursday. 
+
+Our original idea is making a game based on the well-known Battleship but in pool, and instead of destroying ships, we save people.
+In order to win, depends on player 1 or 2 finish getting everyone in *every *floats first win.
+
+ 
 
