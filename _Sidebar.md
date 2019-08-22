@@ -1,6 +1,6 @@
-1. Team and the title details.
-2. Overview of gameplay.
-3. Game screens and flow.
-4. User Interface.
-5. Gameplay.
-6. Assets.
+1. Team and the title details. (Vy)
+2. Overview of gameplay. (Andrew)
+3. Game screens and flow. (David)
+4. User Interface.(Vy)
+5. Gameplay.(Everyone)
+6. Assets.(Ashen)
