@@ -8,7 +8,6 @@
 ##Team and Title details
 
 ##Gameplay overview
-# Battleship the game
 ## Goal
 The goal of the game is try to come up with a strategy to sink all your opponent’s ships on the battlefield.
 The setup of the game
