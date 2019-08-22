@@ -6,7 +6,7 @@
 6. [Assets](#Assets)
 
 # Team and Title details
-
+should separate every section with a straight line. Please include pictures as many as you can
 # Gameplay overview
 ## Goal
 The goal of the game is try to come up with a strategy to sink all your opponent’s ships on the battlefield.
