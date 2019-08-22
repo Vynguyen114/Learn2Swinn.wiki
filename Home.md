@@ -9,17 +9,17 @@
 should separate every section with a straight line. Please include pictures as many as you can
 # Gameplay overview
 ## Goal
-The goal of the game is try to come up with a strategy to get all your people in the floaties on the battlefield.
+The goal of the game is try to come up with a strategy to get all your people in the floaties on the pool.
 The setup of the game
-Players can move ships to different positions to attack the other player.
+Players can move floaties to different positions to get your people into the opponent's floaties.
 ### Rules of the game
-1.	Players should take turns to attack
+1.	Players should take turns to shoot
 2.	The player can either hit or miss the floatie
 3.	Place a red flag on every shots you miss and place a white flag for every shots you hit
 4.	The player must tell the opponent if he/she hits the floatie
 
 ## Overview of the gameplay
-Battleship is a war-themed game. There will be 2 small floaties, 1 medium size floaty and 2 large floaties. The player has to guess the location for the opponent’s floaties and the opponent has to tell if the other player if the shot hit or missed. 
+Battleship is a pool party-themed game. There will be 2 small floaties, 1 medium size floaty and 2 large floaties. The player has to guess the location for the opponent’s floaties and the opponent has to tell if the other player if the shot hit or missed. 
 
 There are 5 different kind of ships that each player will be given during the start of the game:
 * Gudetama, two holes
