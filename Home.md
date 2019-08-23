@@ -37,7 +37,10 @@ During the start of the game, each player will secretly place their floaties on 
 
 # Assets
 **Game Background** -
-https://www.google.com/search?biw=1920&bih=889&tbm=isch&sa=1&ei=_GleXY30Nt-uvgT1l7j4AQ&q=pool+top+down&oq=pool+top+down&gs_l=img.3..0l2j0i5i30j0i8i30l2.371578.381130..381609...2.0..0.299.1745.0j9j1......0....1..gws-wiz-img.......35i39j0i67j0i8i10i30.oE77AT9IxbQ&ved=0ahUKEwiN4vylnpbkAhVfl48KHfULDh8Q4dUDCAY&uact=5#imgdii=atANO1LDx5LzuM:&imgrc=Sr1d3XPU1bqwDM:
+https://drive.google.com/drive/folders/10EBjABZRLcOwR4cRZNW1q7DqfRCk3y_j
+
+**Ship Images** - https://drive.google.com/drive/folders/10EBjABZRLcOwR4cRZNW1q7DqfRCk3y_j
+
 
 **Audio files**
 
