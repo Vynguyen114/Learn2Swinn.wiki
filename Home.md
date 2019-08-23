@@ -36,8 +36,7 @@ During the start of the game, each player will secretly place their floaties on 
 # Rules of the Game
 
 # Assets
-**Game Background** -
-https://drive.google.com/drive/folders/10EBjABZRLcOwR4cRZNW1q7DqfRCk3y_j
+**Game Background** - https://drive.google.com/drive/folders/10EBjABZRLcOwR4cRZNW1q7DqfRCk3y_j
 
 **Ship Images** - https://drive.google.com/drive/folders/10EBjABZRLcOwR4cRZNW1q7DqfRCk3y_j
 
