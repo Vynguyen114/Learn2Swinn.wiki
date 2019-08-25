@@ -4,5 +4,5 @@ Roles in group 3:
 2. Overview of gameplay. (Andrew)
 3. Game screens and flow. (David)
 4. User Interface.(Vy)
-5. Gameplay.(Everyone)
+5. Gameplay.(Vy and Andrew)
 6. Assets.(Ashen)
