@@ -6,7 +6,16 @@
 6. [Assets](#Assets)
 
 # Team and Title details
-should separate every section with a straight line. Please include pictures as many as you can
+This is group 3 from the tutorial class 4 of Swinburne University of Technology. The team has four members following by:
+1.	Vy Nguyen (101578430)
+2.	David Stare (102079989)
+3.	Ashen Forseka (102238586)
+4.	Andrew Andrew (1019029097)
+
+Our group seeks for originality and little bit fun from doing this project so we customised it a little bit to make the game does not look boring and old-fashioned. Instead of taking sea and battleships as our theme, we chose it to be swimming pools and floats. Furthermore, we perfect our idea with the name: Learn2Swinn – a little mix between “Swinburne” and “Swimming” word. That is where the “Learn2Swinn.exe” become our official name for this game.
+
+
+
 # Gameplay overview
 ## Goal
 The goal of the game is try to come up with a strategy to get all your people in the floaties on the pool.
