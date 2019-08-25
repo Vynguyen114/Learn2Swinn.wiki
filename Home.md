@@ -44,7 +44,7 @@ During the start of the game, each player will secretly place their floaties on 
 
 To help the players interact with the game easier, we focused most on graphical user interface. The players can place the floats at wherever legal spots on the swimming pool. Players can toggle the float position to vertical or horizontal by entering letter “T” on their keyboard. Our swimming pool will set with 9x9 grids and placed on the right of the UI. While “Player 1” or “Player 2” text, floats and number of float need to be placed will be put on the left. Following by the input button named “All set”. This picture underneath demonstrates our brief demo GUI idea.
 
-![Brief Learn2Swinn.exe GUI](https://1drv.ms/u/s!AsxGGR0MCBRvh0374B2C_SflcyK8)
+![Brief Learn2Swinn.exe GUI](https://github.com/janyoko123/Learn2Swinn.exe/blob/master/48BF8EA2-AE93-4502-9F1D-9CB31FF64397.jpeg)
 **Picture 1.** Demonstrates brief GUI for Learn2Swinn.exe
 
 # Rules of the Game
