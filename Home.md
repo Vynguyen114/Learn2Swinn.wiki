@@ -30,10 +30,10 @@ Players can move floaties to different positions to get your people into the opp
 ## Overview of the gameplay
 Lean2Swinn is a pool party-themed game. There will be 2 small floaties, 1 medium size floaty and 2 large floaties. The player has to guess the location for the opponent’s floaties and the opponent has to tell if the other player if the shot hit or missed. 
 
-There are 5 different kind of ships that each player will be given during the start of the game:
-* Gudetama, two holes
+There are 3 different kind of ships that each player will be given during the start of the game:
+* Gudetama, five holes
 * Pusheen, three holes
-* Doge, three holes
+* Doge, two holes
 
 During the start of the game, each player will secretly place their floaties on the pool. Floaties can be placed horizontally or vertically. Players are not allowed to move their floaties once the game has begun. Players will take turn firing human cannons, for each turn, player will call out a letter or number that identifies the row and column (e.g. F7, G1). When the shot is fired, the opponent will respond “miss” or “hit”. For every shots, the shot where it landed will be marked with either a red flag or a white flag. Red flag if the shot successfully hit a ship on the pool and white flag if the player missed the shot.  
 
@@ -41,6 +41,11 @@ During the start of the game, each player will secretly place their floaties on 
 # Screens and flow
 
 # User interface
+
+To help the players interact with the game easier, we focused most on graphical user interface. The players can place the floats at wherever legal spots on the swimming pool. Players can toggle the float position to vertical or horizontal by entering letter “T” on their keyboard. Our swimming pool will set with 9x9 grids and placed on the right of the UI. While “Player 1” or “Player 2” text, floats and number of float need to be placed will be put on the left. Following by the input button named “All set”. This picture underneath demonstrates our brief demo GUI idea.
+
+![Brief Learn2Swinn.exe GUI](https://1drv.ms/u/s!AsxGGR0MCBRvh0374B2C_SflcyK8)
+**Picture 1.** Demonstrates brief GUI for Learn2Swinn.exe
 
 # Rules of the Game
 
@@ -66,4 +71,3 @@ If Player Win - http://soundbible.com/1003-Ta-Da.html
 
 
  
-
