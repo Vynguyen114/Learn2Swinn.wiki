@@ -18,27 +18,26 @@ Our group seeks for originality and little bit fun from doing this project so we
 # Gameplay overview
 ## Goal
 The goal of the game is try to come up with a strategy to get all your people in the floaties on the pool.
-The setup of the game
 Players can move floaties to different positions to get your people into the opponent's floaties.
 
 ## Brief instruction how to play the game
-Lean2Swinn is a pool party-themed game. There will be four small Doge floats with one hole, three Pusheen medium size floats with three holes and 2 large Gudetama with five holes. The player has to guess the location for the opponent’s floaties and the opponent has to tell if the other player if the shot hit or missed. 
+Lean2Swinn is a pool party-themed game. There will be four small Doge floats with one hole, three Pusheen medium size floats with three holes and 2 large Gudetama with five holes. Each player has to place all of them on the swimming pool and when they start the game, they will just see the other player's blank swimming pool. The players have to guess float location to save their people.
 
 There are 3 different kind of ships that each player will be given during the start of the game:
 * Gudetama, five holes
 * Pusheen, three holes
 * Doge, one hole
 
-During the start of the game, each player will secretly place their floats on the pool with strategy. Floaties can be placed horizontally or vertically. Players are not allowed to move their floaties once the game has begun. Players will take turn help a person to get on the opponent’s float. When the shot is fired, the player will know if they have “missed” or “hit” a part or a whole float. For every shots, the shot where it landed will be marked with either a red flag or a white flag. Red flag if the shot successfully hit a ship on the pool and white flag if the player missed the shot.  
+During the start of the game, each player will secretly place their floats on the pool with strategy. Floaties can be placed horizontally or vertically. Players are not allowed to move their floaties once the game has begun. Players will take turn help a person from their side to get on the opponent’s float safely. For every time a person jumps, the grid where they landed will be marked with either a red flag or a white flag automatically. Red flag indicates that you guessed one grid right, while white flag means no float exists on that grid.
 
 # Rules of the Game
 
 1.	Players should take turns to throw their person.
 2.	Each player can only throw one person each turn.
 3.	When you place the floats, you can not overlap them.
-4.	 Player can not place float out of the pool.
+4.	Player can not place float out of the pool.
 5.	Float can be put horizontally or vertically.
-6.	 Player can not throw another person on the grid they have thrown before.
+6.	Player can not throw another person on the grid they have thrown before.
 7.	Winner wins when they successfully place everyone safely on the opponent’s floats.
 8.	Winner gets one point every match they win.
 
