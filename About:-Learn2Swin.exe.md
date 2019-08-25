@@ -60,7 +60,7 @@ To help the players interact with the game easier, we focused most on graphical 
 
 **Audio files**
 
-For Ship placement - https://www.audioblocks.com/stock-audio/splash-3-sound-effect.html
+For Float placement - https://www.audioblocks.com/stock-audio/splash-3-sound-effect.html
 
 Correct Hit - http://soundbible.com/2186-Water-Drops.html
 
