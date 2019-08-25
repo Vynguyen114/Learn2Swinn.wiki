@@ -36,11 +36,12 @@ During the start of the game, each player will secretly place their floats on th
 1.	Players should take turns to throw their person.
 2.	Each player can only throw one person each turn.
 3.	When you place the floats, you can not overlap them.
-4.      Player can not place float out of the pool.
+4.	 Player can not place float out of the pool.
 5.	Float can be put horizontally or vertically.
-6.      Player can not throw another person on the grid they have thrown before.
-7.      Winner wins when they successfully place everyone safely on the opponent’s floats.
-8.      Winner gets one point every match they win.
+6.	 Player can not throw another person on the grid they have thrown before.
+7.	Winner wins when they successfully place everyone safely on the opponent’s floats.
+8.	Winner gets one point every match they win.
+
 
 # Screens and flow
 
