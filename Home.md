@@ -1,8 +1,8 @@
 1. [Team and Title details](#Team-and-Title-details)
 2. [Gameplay overview](#Gameplay-overview)
-3. [Screens and flow](#Screens-and-flow)
-4. [User interface](#User-interface)
-5. [Rules of the Game](#Rules-of-the-Game)
+3. [Rules of the Game](#Rules-of-the-Game)
+4. [Screens and flow](#Screens-and-flow)
+5. [User interface](#User-interface)
 6. [Assets](#Assets)
 
 # Team and Title details
@@ -15,28 +15,32 @@ This is group 3 from the tutorial class 4 of Swinburne University of Technology.
 Our group seeks for originality and little bit fun from doing this project so we customised it a little bit to make the game does not look boring and old-fashioned. Instead of taking sea and battleships as our theme, we chose it to be swimming pools and floats. Furthermore, we perfect our idea with the name: Learn2Swinn – a little mix between “Swinburne” and “Swimming” word. That is where the “Learn2Swinn.exe” become our official name for this game.
 
 
-
 # Gameplay overview
 ## Goal
 The goal of the game is try to come up with a strategy to get all your people in the floaties on the pool.
 The setup of the game
 Players can move floaties to different positions to get your people into the opponent's floaties.
-### Rules of the game
-1.	Players should take turns to shoot
-2.	The player can either hit or miss the floatie
-3.	Place a red flag on every shots you miss and place a white flag for every shots you hit
-4.	The player must tell the opponent if he/she hits the floatie
 
-## Overview of the gameplay
-Lean2Swinn is a pool party-themed game. There will be 2 small floaties, 1 medium size floaty and 2 large floaties. The player has to guess the location for the opponent’s floaties and the opponent has to tell if the other player if the shot hit or missed. 
+## Brief instruction how to play the game
+Lean2Swinn is a pool party-themed game. There will be four small Doge floats with one hole, three Pusheen medium size floats with three holes and 2 large Gudetama with five holes. The player has to guess the location for the opponent’s floaties and the opponent has to tell if the other player if the shot hit or missed. 
 
 There are 3 different kind of ships that each player will be given during the start of the game:
 * Gudetama, five holes
 * Pusheen, three holes
-* Doge, two holes
+* Doge, one hole
 
-During the start of the game, each player will secretly place their floaties on the pool. Floaties can be placed horizontally or vertically. Players are not allowed to move their floaties once the game has begun. Players will take turn firing human cannons, for each turn, player will call out a letter or number that identifies the row and column (e.g. F7, G1). When the shot is fired, the opponent will respond “miss” or “hit”. For every shots, the shot where it landed will be marked with either a red flag or a white flag. Red flag if the shot successfully hit a ship on the pool and white flag if the player missed the shot.  
+During the start of the game, each player will secretly place their floats on the pool with strategy. Floaties can be placed horizontally or vertically. Players are not allowed to move their floaties once the game has begun. Players will take turn help a person to get on the opponent’s float. When the shot is fired, the player will know if they have “missed” or “hit” a part or a whole float. For every shots, the shot where it landed will be marked with either a red flag or a white flag. Red flag if the shot successfully hit a ship on the pool and white flag if the player missed the shot.  
 
+# Rules of the Game
+
+1.	Players should take turns to throw their person.
+2.	Each player can only throw one person each turn.
+3.	When you place the floats, you can not overlap them.
+4.      Player can not place float out of the pool.
+5.	Float can be put horizontally or vertically.
+6.      Player can not throw another person on the grid they have thrown before.
+7.      Winner wins when they successfully place everyone safely on the opponent’s floats.
+8.      Winner gets one point every match they win.
 
 # Screens and flow
 
@@ -47,7 +51,6 @@ To help the players interact with the game easier, we focused most on graphical 
 ![Brief Learn2Swinn.exe GUI](https://github.com/janyoko123/Learn2Swinn.exe/blob/master/48BF8EA2-AE93-4502-9F1D-9CB31FF64397.jpeg)
 **Picture 1.** Demonstrates brief GUI for Learn2Swinn.exe
 
-# Rules of the Game
 
 # Assets
 **Game Background** - https://drive.google.com/drive/folders/10EBjABZRLcOwR4cRZNW1q7DqfRCk3y_j
