@@ -43,7 +43,7 @@ During the start of the game, each player will secretly place their floats on th
 
 
 # Screens and flow
-
+![](https://raw.githubusercontent.com/janyoko123/Learn2Swinn.exe/master/Game%20screens%20and%20flow.PNG)
 # User interface
 
 To help the players interact with the game easier, we focused most on graphical user interface. The players can place the floats at wherever legal spots on the swimming pool. Players can toggle the float position to vertical or horizontal by entering letter “T” on their keyboard. Our swimming pool will set with 9x9 grids and placed on the right of the UI. While “Player 1” or “Player 2” text, floats and number of float need to be placed will be put on the left. Following by the input button named “All set”. This picture underneath demonstrates our brief demo GUI idea.
