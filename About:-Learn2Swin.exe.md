@@ -21,12 +21,12 @@ The goal of the game is try to come up with a strategy to get all your people in
 Players can move floaties to different positions to get your people into the opponent's floaties.
 
 ## Brief instruction how to play the game
-Lean2Swinn is a pool party-themed game. There will be four small Doge floats with one hole, three Pusheen medium size floats with three holes and 2 large Gudetama with five holes. Each player has to place all of them on the swimming pool and when they start the game, they will just see the other player's blank swimming pool. The players have to guess float location to save their people.
+Lean2Swinn is a pool party-themed game. There will be four small Gudetama floats with one hole, three Pusheen medium size floats with three holes and 2 large Doge with five holes. Each player has to place all of them on the swimming pool and when they start the game, they will just see the other player's blank swimming pool. The players have to guess float location to save their people.
 
 There are 3 different kind of ships that each player will be given during the start of the game:
-* Gudetama, five holes
+* Gudetama, one hole
 * Pusheen, three holes
-* Doge, one hole
+* Doge, five holes
 
 During the start of the game, each player will secretly place their floats on the pool with strategy. Floaties can be placed horizontally or vertically. Players are not allowed to move their floaties once the game has begun. Players will take turn help a person from their side to get on the opponent’s float safely. For every time a person jumps, the grid where they landed will be marked with either a red flag or a white flag automatically. Red flag indicates that you guessed one grid right, while white flag means no float exists on that grid.
 
