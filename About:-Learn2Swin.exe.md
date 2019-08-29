@@ -57,7 +57,9 @@ To help the players interact with the game easier, we focused most on graphical 
 # Assets
 **Game Background** - ![background](https://user-images.githubusercontent.com/54136895/63913599-088d3600-ca74-11e9-9047-af7ac320fc0d.PNG)
 
-**Float Images** - ![Ships](https://user-images.githubusercontent.com/54136895/63913682-5a35c080-ca74-11e9-9101-bbd32f812eb2.PNG)
+
+**Float Images** -
+ ![Ships](https://user-images.githubusercontent.com/54136895/63913682-5a35c080-ca74-11e9-9101-bbd32f812eb2.PNG)
 
 
 **Audio files**
