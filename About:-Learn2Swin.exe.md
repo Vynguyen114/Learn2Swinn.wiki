@@ -55,7 +55,7 @@ To help the players interact with the game easier, we focused most on graphical 
 
 
 # Assets
-**Game Background** - https://drive.google.com/drive/folders/10EBjABZRLcOwR4cRZNW1q7DqfRCk3y_j
+**Game Background** - ![background](https://user-images.githubusercontent.com/54136895/63913599-088d3600-ca74-11e9-9047-af7ac320fc0d.PNG)
 
 **Ship Images** - https://drive.google.com/drive/folders/10EBjABZRLcOwR4cRZNW1q7DqfRCk3y_j
 
