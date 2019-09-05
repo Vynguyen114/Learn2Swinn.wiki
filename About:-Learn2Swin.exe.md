@@ -94,6 +94,9 @@ as possible. This comes from a variety of factors:
 - File and folder organisation
 - Object oriented programming or procedural
 Source (1)
+
+
+
 For the commenting, it is appropriate to add them in the development process. This will ensure that
 the developers are not confused by each other’s code segments and don’t have to waste time
 reading through the code to figure out how it works. Too many comments however, will make the
