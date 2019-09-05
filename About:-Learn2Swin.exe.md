@@ -75,7 +75,7 @@ If Player Lose - http://soundbible.com/1049-Monster-Laugh.html
 
 If Player Win - http://soundbible.com/1003-Ta-Da.html
 
-#Coding-standards
+# Coding-standards
 Coding Standards
 
 D5: Coding conventions:
