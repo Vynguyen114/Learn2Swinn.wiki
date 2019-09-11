@@ -46,6 +46,13 @@ Sources:
 1) https://code.tutsplus.com/tutorials/top-15-best-practices-for-writing-super-readable-code--
 net-8118
 
+# VB File Description
+![table 1 ](https://github.com/janyoko123/Learn2Swinn/blob/master/aaaaaaaa.png)
+
+![Table 2](https://github.com/janyoko123/Learn2Swinn/blob/master/bbbbbbbbb.png)
+
+**Table . Shows the description of each available VB file**
+
 # BUG, TODO, FIXME
 1. TODO Line 7 of DeployementController.vb
 2. TODO Line 85 of DeploymentController.vb
@@ -108,9 +115,4 @@ net-8118
 59. TODO Line 263 of UtilityFunctions.vb
 
 
-## VB File Description
-![table 1 ](https://github.com/janyoko123/Learn2Swinn/blob/master/aaaaaaaa.png)
 
-![Table 2](https://github.com/janyoko123/Learn2Swinn/blob/master/bbbbbbbbb.png)
-
-**Table . Shows the description of each available VB file**
