@@ -114,5 +114,9 @@ net-8118
 58. TODO Line 257 of UtilityFunctions.vb
 59. TODO Line 263 of UtilityFunctions.vb
 
+# Code-documentation
+D8: Code Documentation 
 
+**Description of two missing summary comments in the VB code and determining how useful the rest of the documentation is**
 
+The Doccumented code was all complete except for two files: GameLogic.vb and GameResources.vb. Each other file contained summaries that accurately and succinctly described the purpose of a block of code. Reading through the code in GameLogic.vb suggests the file opens a new graphics window, loads the required resources, Handles the input and refreshes the screen and stays open until the user executes a close command. GameResources.vb on the other hand, has a few summary sections undocumented but the rest documented. The uncommented few seem to load various resources for the game to use such as fonts, images, music and ships. 
