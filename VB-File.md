@@ -59,7 +59,7 @@ net-8118
 3. BUG Line 127 of DeploymentController.vb
 4. TODO Line 159 of DeploymentController.vb
 5. FIX ME Line 15 of DiscoveryController.vb
-6. TODO Line 48 of DisoveryControl.vb
+6. TODO Line 48 of DisoveryController.vb
 7. TODO Line 13 of EndingGameController.vb
 8. FIX ME Line 41 of EndingGameController.vb
 9. TODO Line 24 of GameController.vb
