@@ -1,2 +1,2 @@
 In task R1 I have to convert the all the VB codes to the C# codes, So I have used two platforms called Telerik & Roslyn code converter. Using this two platforms I converted all the VB codes to C# codes and uploaded to the Github. Those two tools are very user friendly it’s easy to use we have to just select the code language and the needed code language that we have to convert the code.
-https://user-images.githubusercontent.com/54136895/64773825-5f2b6180-d596-11e9-8e9a-835d556abd27.png
+![](https://user-images.githubusercontent.com/54136895/64773825-5f2b6180-d596-11e9-8e9a-835d556abd27.png)
