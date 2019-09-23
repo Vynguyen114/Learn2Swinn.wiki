@@ -58,65 +58,74 @@ In task R1 I have to convert the all the VB codes to the C# codes, So I have use
 **Table . Shows the description of each available VB file**
 
 # BUG, TODO, FIXME
-1. TODO Line 7 of DeployementController.vb
-2. TODO Line 85 of DeploymentController.vb
-3. BUG Line 127 of DeploymentController.vb
-4. TODO Line 159 of DeploymentController.vb
-5. FIX ME Line 15 of DiscoveryController.vb
-6. TODO Line 48 of DisoveryController.vb
-7. TODO Line 13 of EndingGameController.vb
-8. FIX ME Line 41 of EndingGameController.vb
-9. TODO Line 24 of GameController.vb
-10. TODO Line 35 of GameController.vb
-11. TODO Line 46 of GameController.vb
-12. BUG Line 74 of GameController.vb
-13. FIX ME Line 66 of GameController.vb
-14. TODO Line 95 of GameController.vb
-15. TODO Line 12 of GameLogic.vb
-16. TODO Line 6 of GameResources.vb
-17. TODO Line 13 of GameResources.vb
-18. BUG Line 89 of GameResources.vb
-19. FIX ME Line 176 of GameResources.vb
-20. TODO Line 236 of GameResources.vb
-21. TODO Line 243 of GameResources.vb
-22. TODO Line 257 of GameResources.vb
-23. TODO Line 264 of GameResources.vb
-24. FIX ME Line 18 of HighScoreController.vb
-25. TODO Line 27 of HighScoreController.vb
-26. FIX ME Line 50 of HighScoreController.vb
-27. FIX ME Line 88 of HighScoreController.vb
-28. FIX ME Line 107 of HighScoreController.vb
-29. FIX ME Line 136 of HighScoreController.vb
-30. BUG Line 149 of HighScoreController.vb
-31. FIX ME Line 17 of MenuController.vb
-32. TODO Line 54 of MenuController.vb
-33. TODO Line 61 of MenuController.vb
-34. TODO Line 76 of MenuController.vb
-35. FIX ME Line 87 of MenuController.vb
-36. TODO Line 115 of MenuController.vb
-37. TODO Line 125 of MenuController.vb
-38. TODO Line 138 of MenuController.vb
-39. TODO Line 150 of MenuController.vb
-40. TODO Line 165 of MenuController.vb
-41. TODO Line 193 of MenuController.vb
-42. BUG Line 204 of MenuController.vb
-43. BUG Line 216 of MenuController.vb
-44. FIX ME Line 231 of MenuController.vb
-45. TODO Line 248 of MenuController.vb
-46. TODO Line 265 of MenuController.vb
-47. TODO Line 45 of UtilityFunctions.vb
-48. TODO Line 68 of UtilityFunctions.vb
-49. TODO Line 77 of UtilityFunctions.vb
-50. FIX ME Line 100 of UtilityFunctions.vb
-51. TODO Line 179 of UtilityFunctions.vb
-52. TODO Line 191 of UtilityFunctions.vb
-53. FIX ME Line 198 of UtilityFunctions.vb
-54. TODO Line 214 of UtilityFunctions.vb
-55. TODO Line 218 of UtilityFunctions.vb
-56. FIX ME Line 224 of UtilityFunctions.vb
-57. TODO Line 242 of UtilityFunctions.vb
-58. TODO Line 257 of UtilityFunctions.vb
-59. TODO Line 263 of UtilityFunctions.vb
+1. TODO in Line 97 DeploymentController.vb
+2. FIXME in Line 90 DeploymentController.vb
+3. TODO in Line 115 DeploymentController.vb
+4. BUG in Line 118-119 DeploymentController.vb
+5. BUG in Line 122-123 DeploymentController.vb
+6. TODO in Line 126 DeploymentController.vb
+7. BUG in Line 133-135 DeploymentController.vb
+8. BUG in Line 138-139 DeploymentController.vb
+9. BUG in Line 146-147 DeploymentController.vb
+10. FIXME in Line 158 DeploymentController.vb
+11. TODO in Line 33 DiscoveryController.vb
+12. FIXME in Line 22-23 GameController.vb
+13. FIXME in Line 33-34 GameController.vb
+14. FIXME in Line 44-45 GameController.vb
+15. TODO in Line 53 GameController.vb
+16. TODO in Line 56 GameController.vb
+17. TODO in Line 69 GameController.vb
+18. TODO in Line 72 GameController.vb
+19. TODO in line 84 GameController.vb
+20. TODO in Line 96 GameController.vb
+21. BUG in Line 105-106 GameController.vb
+22. BUG in Line 135-136 GameController.vb
+23. TODO in Line 188 GameController.vb
+24. BUG in Line 198-199 GameController.vb
+25. BUG in Line 225 GameController.vb
+26. TODO in Line 247 GameController.vb
+27. FIXME in line 305 GameController.vb
+28. FIXME in Line 314 GameController.vb
+29. FIXME in Line 330 GameController.vb
+30. TODO in line 3 GameLogic.vb
+31. TODO in Line 6 GameLogic.vb
+32. TODO in Line 11 GameLogic.vb
+33. TODO in line 19 GameLogic.vb
+34. TODO in line 14 Gameresources.vb
+35. TODO in Line 19 Gameresources.vb
+36. TODO in Line 26 Gameresources.vb
+37. TODO in line 33 Gameresources.vb
+38. FIXME in Line 56 Gameresources.vb
+39. FIXME in Line 66 Gameresources.vb
+40. FIXME in Line 76 Gameresources.vb
+41. FIXME in Line 86 Gameresources.vb
+42. TODO in Line 185 Gameresources.vb
+43. TODO in Line 192 Gameresources.vb
+44. FIXME in Line 25 HighScoreController.vb
+45. BUG in Line 26 HighScoreController.vb
+46. TODO in Line 57 HighScoreController.vb
+47. TODO in Line 116 HighScoreController.vb
+48. BUG in Line 123 HighScoreController.vb
+49. FIXME in Line 145 HighScoreController.vb
+50. BUG in Line 154 HighScoreController.vb
+51. TODO in Line 155 HighScoreController.vb
+52. TODO in Line 96 MenuController.vb
+53. TODO in Line 104 MenuController.vb
+54. BUG in Line 116-117 MenuController.vb
+55. BUG in Line 126-127 MenuController.vb
+56. BUG in Line 139-140 MenuController.vb
+57. BUG in Line 175 MenuController.vb
+58. FIXME in Line 257 MenuController.vb
+59. FIXME in Line 270-271 MenuController.vb
+60. BUG in Line 51 UtilityFunctions.vb
+61. BUG in Line 53 UtilityFunctions.vb
+62. BUG in Line 101 UtilityFunctions.vb
+63. TODO in Line 106 UtilityFunctions.vb
+64. BUG in Line 121 UtilityFunctions.vb
+65. TODO in Line 146 UtilityFunctions.vb
+66. FIXME in Line 157 UtilityFunctions.vb
+67.  
+
 
 # Code-documentation
 D8: Code Documentation 
