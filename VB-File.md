@@ -58,6 +58,20 @@ In task R1 I have to convert the all the VB codes to the C# codes, So I have use
 **Table . Shows the description of each available VB file**
 
 # BUG, TODO, FIXME
+TODO:
+- List the bugs and fix it
+- Convert vb to C#
+- Fix the game running from GameMain with C# code
+
+BUGS:
+- Deploy ships to unwanted tile. 
+
+- Change AI option does not work.
+
+FIXME:
+- missing file: siren.wav
+
+
 1. TODO in Line 97 DeploymentController.vb
 2. FIXME in Line 90 DeploymentController.vb
 3. TODO in Line 115 DeploymentController.vb
