@@ -72,58 +72,6 @@ FIXME:
 - missing file: siren.wav
 
 
-1. TODO in Line 97 DeploymentController.vb
-2. FIXME in Line 90 DeploymentController.vb
-3. TODO in Line 115 DeploymentController.vb
-4. BUG in Line 118-119 DeploymentController.vb
-5. BUG in Line 122-123 DeploymentController.vb
-6. TODO in Line 126 DeploymentController.vb
-7. BUG in Line 133-135 DeploymentController.vb
-8. BUG in Line 138-139 DeploymentController.vb
-9. BUG in Line 146-147 DeploymentController.vb
-10. FIXME in Line 158 DeploymentController.vb
-11. TODO in Line 33 DiscoveryController.vb
-12. TODO in Line 53 GameController.vb
-13. TODO in Line 56 GameController.vb
-14. TODO in Line 69 GameController.vb
-15. TODO in Line 72 GameController.vb
-16. TODO in line 84 GameController.vb
-17. TODO in Line 96 GameController.vb
-18. TODO in Line 188 GameController.vb
-19. TODO in Line 247 GameController.vb
-20. TODO in line 3 GameLogic.vb
-21. TODO in Line 6 GameLogic.vb
-22. TODO in Line 11 GameLogic.vb
-23. TODO in line 19 GameLogic.vb
-24. TODO in line 14 Gameresources.vb
-25. TODO in Line 19 Gameresources.vb
-26. TODO in Line 26 Gameresources.vb
-27. TODO in line 33 Gameresources.vb
-28. TODO in Line 185 Gameresources.vb
-29. TODO in Line 192 Gameresources.vb
-30. TODO in Line 57 HighScoreController.vb
-31. TODO in Line 116 HighScoreController.vb
-32. BUG in Line 123 HighScoreController.vb
-33. BUG in Line 154 HighScoreController.vb
-34. TODO in Line 166 HighScoreController.vb
-35. TODO in Line 96 MenuController.vb
-36. TODO in Line 104 MenuController.vb
-37. BUG in Line 116-117 MenuController.vb
-38. BUG in Line 126-127 MenuController.vb
-39. BUG in Line 139-140 MenuController.vb
-40. BUG in Line 175 MenuController.vb
-41. FIXME in Line 257 MenuController.vb
-42. FIXME in Line 270-271 MenuController.vb
-43. BUG in Line 51 UtilityFunctions.vb
-44. BUG in Line 53 UtilityFunctions.vb
-45. BUG in Line 101 UtilityFunctions.vb
-46. TODO in Line 106 UtilityFunctions.vb
-47. BUG in Line 121 UtilityFunctions.vb
-48. TODO in Line 146 UtilityFunctions.vb
-49. FIXME in Line 157 UtilityFunctions.vb
-50.  
-
-
 # Code-documentation
 D8: Code Documentation 
 
