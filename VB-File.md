@@ -65,7 +65,7 @@ TODO:
 
 BUGS:
 - Deploy ships to unwanted tile. 
-
+- Click High score, it would break
 - Change AI option does not work.
 
 FIXME:
